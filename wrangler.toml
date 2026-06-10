@@ -1,0 +1,8 @@
+name = "worldcup-ip-check-0610xk"
+compatibility_date = "2026-06-10"
+pages_build_output_dir = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"

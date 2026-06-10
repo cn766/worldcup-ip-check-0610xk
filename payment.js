@@ -77,9 +77,9 @@
         overlay.className = 'pro-overlay';
         overlay.innerHTML = `
             <div class="pro-overlay-inner">
-                <div class="pro-overlay-badge">🚀 专业版即将上线</div>
-                <div class="pro-overlay-date">预计 ${PRO_TARGET_DATE} 开放购买</div>
-                <div class="pro-overlay-hint">扫码关注，上线第一时间通知你</div>
+                <div class="pro-overlay-badge">📤 分享给朋友看看</div>
+                <div class="pro-overlay-date">每多一个朋友用，你就多一份合规保障</div>
+                <div class="pro-overlay-hint">永久免费 · 无需登录 · 无限生成</div>
             </div>
         `;
 
