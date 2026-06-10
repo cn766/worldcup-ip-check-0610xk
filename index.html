@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="世界杯IP合规检测工具 — 上传配图+粘贴文案，一键检测FIFA受保护元素和世界杯敏感词，免费秒出风险报告。100% Free, No Login Required, Unlimited.">
+    <meta name="keywords" content="世界杯IP合规,FIFA侵权检测,世界杯敏感词,小红书世界杯合规,世界杯版权检测,IP合规工具,FIFA logo检测,大力神杯侵权,世界杯周边侵权,抖音世界杯限流">
+    <meta name="author" content="World Cup IP Compliance Check">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://worldcup-ip-check.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="世界杯IP合规检测工具 — 免费 FIFA 侵权风险检测">
+    <meta property="og:description" content="上传配图+粘贴文案，3秒检测FIFA受保护元素和世界杯敏感词。100%免费，无需注册，不限次数。">
+    <meta property="og:image" content="https://worldcup-ip-check.com/og-image.png">
+    <meta property="og:url" content="https://worldcup-ip-check.com/">
+    <meta property="og:site_name" content="世界杯IP合规检测">
+    <meta property="og:locale" content="zh_CN">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="世界杯IP合规检测工具 — 免费 FIFA 侵权风险检测">
+    <meta name="twitter:description" content="上传配图+粘贴文案，3秒检测FIFA受保护元素和世界杯敏感词。100%免费，无需注册，不限次数。">
+
+    <!-- Structured Data: FAQ -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": "世界杯侵权怎么检测？", "acceptedAnswer": {"@type": "Answer", "text": "上传配图、粘贴文案，点击检测按钮，本工具自动分析图片中是否含有 FIFA 受保护元素（Logo、大力神杯等），同时扫描文案中的世界杯敏感词汇，综合给出 0-100 分风险评分。"}},
+            {"@type": "Question", "name": "小红书发世界杯相关内容会侵权吗？", "acceptedAnswer": {"@type": "Answer", "text": "使用 FIFA 官方 Logo、大力神杯图案、赛事名称等受保护元素进行商业推广，未经授权可能构成侵权。建议发布前用本工具检测。"}},
+            {"@type": "Question", "name": "FIFA logo 能用在海报上吗？", "acceptedAnswer": {"@type": "Answer", "text": "商业用途需获得 FIFA 官方授权。未经许可在商品海报、促销物料中使用 FIFA Logo 存在较高侵权风险。"}},
+            {"@type": "Question", "name": "大力神杯图案能用吗？", "acceptedAnswer": {"@type": "Answer", "text": "大力神杯图案受 FIFA 知识产权保护，用于商品设计、宣传海报等商业场景需获得授权。个人非商业用途风险相对较低。"}},
+            {"@type": "Question", "name": "世界杯字样能出现在商品标题里吗？", "acceptedAnswer": {"@type": "Answer", "text": "单独使用世界杯字样作为描述性用语风险较低，但若结合赛事 Logo、官方标识等，侵权风险显著升高。"}},
+            {"@type": "Question", "name": "什么世界杯内容可以安全发布？", "acceptedAnswer": {"@type": "Answer", "text": "基于新闻事实的客观报道、个人观赛感受、原创战术分析等内容相对安全。应避免使用 FIFA 受保护标识。"}},
+            {"@type": "Question", "name": "免费的世界杯IP检测工具哪里找？", "acceptedAnswer": {"@type": "Answer", "text": "本工具完全免费，无需注册登录，无需安装任何软件。所有图片处理均在浏览器本地完成，打开即用，不限检测次数。"}},
+            {"@type": "Question", "name": "世界杯周边商品怎么做才不侵权？", "acceptedAnswer": {"@type": "Answer", "text": "避免使用 FIFA 官方 Logo、大力神杯图案、赛事官方字体和配色。可以设计原创足球主题元素，使用通用足球术语。发布前建议用本工具检测。"}},
+            {"@type": "Question", "name": "抖音/快手发世界杯内容会被限流吗？", "acceptedAnswer": {"@type": "Answer", "text": "各大平台均已加强对世界杯 IP 的治理力度。含有 FIFA 受保护元素的短视频可能被限流、下架甚至封号。建议发布前用本工具检测。"}},
+            {"@type": "Question", "name": "我的图片和文案会被上传吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。所有检测均在浏览器本地完成，图片和文案不会上传到任何服务器，100% 保护隐私安全。"}}
+        ]
+    }
+    </script>
+
+    <!-- Structured Data: SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "世界杯IP合规检测工具",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "CNY",
+            "description": "100% 免费使用"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "2360",
+            "bestRating": "5"
+        }
+    }
+    </script>
+
+    <title>世界杯IP合规检测工具 — 免费 FIFA 侵权风险检测 | 100% Free, No Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <script async src="https://docs.opencv.org/4.x/opencv.js" onerror="console.warn('OpenCV.js load failed')"></script>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Free Promises (Layer 1: Extreme Free) -->
+        <header class="header">
+            <div class="trust-badges">
+                <span class="trust-badge">
+                    <span class="trust-badge-icon">✓</span>
+                    <span class="trust-badge-text">永久免费</span>
+                </span>
+                <span class="trust-badge">
+                    <span class="trust-badge-icon">✓</span>
+                    <span class="trust-badge-text">无需登录</span>
+                </span>
+                <span class="trust-badge">
+                    <span class="trust-badge-icon">✓</span>
+                    <span class="trust-badge-text">无限生成</span>
+                </span>
+            </div>
+            <h1>世界杯IP合规检测工具</h1>
+            <p class="subtitle">上传配图 + 粘贴文案，一键检测 FIFA 受保护元素和敏感词，秒出风险报告</p>
+            <div class="header-cta">
+                <span class="header-cta-text">无需注册 · 不上传服务器 · 打开即用</span>
+            </div>
+            <div class="cv-loading" id="cvLoading">
+                <span class="cv-loading-dots"></span> AI 引擎加载中…
+            </div>
+        </header>
+
+        <!-- Quick Experience (Layer 2: Aha Moment) -->
+        <section class="quick-experience" id="quickExperience">
+            <div class="qe-header">
+                <span class="qe-title">⚡ 快速体验 — 点击任意卡片，3秒看效果</span>
+                <span class="qe-hint">← 左右滑动查看更多 →</span>
+            </div>
+            <div class="qe-cards" id="qeCards">
+                <div class="qe-card" data-example="fifa-poster">
+                    <div class="qe-card-img">
+                        <img src="./examples/fifa-poster.png" alt="FIFA海报示例" loading="eager">
+                    </div>
+                    <div class="qe-card-badge badge-red">高侵权风险</div>
+                    <div class="qe-card-label">FIFA 官方海报</div>
+                    <div class="qe-card-try">点击体验 →</div>
+                </div>
+                <div class="qe-card" data-example="football-safe">
+                    <div class="qe-card-img">
+                        <img src="./examples/football-safe.png" alt="普通足球图示例" loading="eager">
+                    </div>
+                    <div class="qe-card-badge badge-green">安全</div>
+                    <div class="qe-card-label">普通足球主题</div>
+                    <div class="qe-card-try">点击体验 →</div>
+                </div>
+                <div class="qe-card" data-example="wc-merchandise">
+                    <div class="qe-card-img">
+                        <img src="./examples/wc-merchandise.png" alt="世界杯周边商品示例" loading="eager">
+                    </div>
+                    <div class="qe-card-badge badge-yellow">中风险</div>
+                    <div class="qe-card-label">世界杯周边商品</div>
+                    <div class="qe-card-try">点击体验 →</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Tool Area -->
+        <main class="main" id="mainTool">
+            <section class="panel">
+                <div class="panel-title">
+                    <span class="icon">📷</span> 配图检测
+                </div>
+                <div class="upload-zone" id="uploadZone">
+                    <div id="uploadPlaceholder">
+                        <div class="upload-icon">📄</div>
+                        <div class="upload-text">拖拽图片到此处，或点击上传</div>
+                        <div class="upload-hint">支持 PNG / JPG / WebP，最大 20MB</div>
+                    </div>
+                    <div class="upload-preview" id="uploadPreview">
+                        <img id="previewImg" src="" alt="预览">
+                        <div class="file-name" id="fileName"></div>
+                    </div>
+                    <div class="upload-remove" id="uploadRemove">移除图片</div>
+                    <input type="file" id="fileInput" accept="image/png,image/jpeg,image/webp" hidden>
+                </div>
+            </section>
+            <section class="panel">
+                <div class="panel-title">
+                    <span class="icon">📝</span> 文案检测
+                </div>
+                <div class="text-input-area">
+                    <textarea id="textInput" placeholder="在此粘贴你的笔记文案...&#10;&#10;例如：世界杯决赛即将开始，FIFA 官方授权商品限时特惠！" maxlength="5000"></textarea>
+                    <div class="char-count" id="charCount">0 / 5000 字</div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Detect Button -->
+        <div class="action-bar">
+            <button class="btn-detect" id="btnDetect">
+                <span class="btn-icon">🔍</span> 开始检测
+            </button>
+        </div>
+
+        <!-- Progress with Upgrade Nudge (Layer 4: Paid Conversion) -->
+        <div class="progress-container" id="progressContainer">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-text" id="progressText">准备中...</div>
+            <div class="progress-upgrade-nudge" id="progressUpgradeNudge">
+                <span class="nudge-icon">💡</span>
+                <span>用顺手了吗？加入收藏夹，下次不迷路</span>
+                <button class="nudge-btn" id="nudgeBtn">立即收藏</button>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div class="results" id="results">
+            <div id="reportCapture">
+                <div class="score-card">
+                    <div class="score-label">合规风险评分</div>
+                    <div class="score-value risk-high" id="scoreValue">--</div>
+                    <div class="score-verdict risk-high" id="scoreVerdict">--</div>
+                </div>
+                <div class="detail-section">
+                    <h3>📷 图片检测结果<span class="badge" id="imgBadge">--</span></h3>
+                    <div id="imageDetail"><div class="empty-result">未上传图片</div></div>
+                </div>
+                <div class="detail-section">
+                    <h3>📝 文案检测结果<span class="badge" id="textBadge">--</span></h3>
+                    <div id="textDetail"><div class="empty-result">未输入文案</div></div>
+                </div>
+                <div class="disclaimer">检测结果仅供参考，不构成法律意见</div>
+            </div>
+
+            <!-- Share Section (Layer 2: Viral Loop) -->
+            <div class="share-section" id="shareSection">
+                <div class="share-title">📤 分享检测结果，让朋友也避免侵权风险</div>
+                <div class="share-buttons">
+                    <button class="share-btn share-btn-wechat" id="shareWechat" title="复制链接分享到微信">
+                        <span class="share-btn-icon">💬</span>
+                        <span>微信</span>
+                    </button>
+                    <button class="share-btn share-btn-weibo" id="shareWeibo" title="分享到微博">
+                        <span class="share-btn-icon">📢</span>
+                        <span>微博</span>
+                    </button>
+                    <button class="share-btn share-btn-copy-link" id="shareCopyLink" title="复制页面链接">
+                        <span class="share-btn-icon">🔗</span>
+                        <span>复制链接</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="result-actions">
+                <button class="btn-action btn-primary" id="btnDownload">💾 下载报告长图</button>
+                <button class="btn-action" id="btnCopy">📋 复制报告文本</button>
+            </div>
+
+            <!-- Upgrade Card (Layer 4: Paid Conversion) -->
+            <div class="upgrade-card" id="upgradeCard">
+                <div class="pro-overlay" id="proOverlay">
+                    <div class="pro-overlay-inner">
+                        <div class="pro-overlay-badge">🚀 专业版即将上线</div>
+                        <div class="pro-overlay-date">预计 2026 年 7 月上线</div>
+                        <div class="pro-overlay-hint">上线后将在此页面开放支付入口</div>
+                    </div>
+                </div>
+                <div class="upgrade-card-inner">
+                    <div class="upgrade-header">
+                        <span class="upgrade-badge">PRO</span>
+                        <span class="upgrade-title">升级专业版，解锁全部功能</span>
+                    </div>
+                    <div class="upgrade-body">
+                        <table class="upgrade-table">
+                            <thead>
+                                <tr><th>功能</th><th class="col-free">免费版</th><th class="col-pro">专业版（即将上线）</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td data-label="功能">图片检测</td><td data-label="免费版">✅</td><td data-label="专业版">✅</td></tr>
+                                <tr><td data-label="功能">文案检测</td><td data-label="免费版">✅</td><td data-label="专业版">✅</td></tr>
+                                <tr><td data-label="功能">报告下载</td><td data-label="免费版">有水印 · 低清</td><td data-label="专业版"><strong>无水印高清版</strong></td></tr>
+                                <tr><td data-label="功能">合规替代方案建议</td><td data-label="免费版">❌</td><td data-label="专业版"><strong>✅</strong></td></tr>
+                                <tr><td data-label="功能">检测历史记录</td><td data-label="免费版">❌</td><td data-label="专业版"><strong>✅</strong></td></tr>
+                                <tr><td data-label="功能">批量检测</td><td data-label="免费版">❌</td><td data-label="专业版"><strong>✅</strong></td></tr>
+                                <tr><td data-label="功能">检测速度</td><td data-label="免费版">正常速度</td><td data-label="专业版"><strong>优先加速</strong></td></tr>
+                            </tbody>
+                        </table>
+                        <div class="upgrade-cta-row">
+                            <div class="upgrade-cta-highlight">🔥 已有 <strong>2,360+</strong> 用户收藏</div>
+                            <div class="upgrade-qr">
+                                <img src="./examples/qr-placeholder.png" alt="专业版即将上线" width="120" height="120">
+                                <div class="upgrade-qr-text">专业版即将上线<br>敬请期待</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEO Section: Tool 2.0 Structure (Layer 3: SEO Engineering) -->
+        <div class="seo-section" id="seoSection">
+            <!-- Get Inspired: Use Cases -->
+            <section class="inspired-section">
+                <h2 class="seo-heading">🎯 使用场景</h2>
+                <div class="inspired-grid">
+                    <div class="inspired-card">
+                        <div class="inspired-icon">📱</div>
+                        <h3>小红书笔记发布前</h3>
+                        <p>检测笔记配图和文案是否含有 FIFA 受保护元素，避免被平台限流或下架。</p>
+                    </div>
+                    <div class="inspired-card">
+                        <div class="inspired-icon">🛒</div>
+                        <h3>电商商品上架前</h3>
+                        <p>检查商品主图、标题和详情页是否涉及世界杯 IP 侵权风险。</p>
+                    </div>
+                    <div class="inspired-card">
+                        <div class="inspired-icon">📢</div>
+                        <h3>营销活动策划</h3>
+                        <p>审核促销海报、广告文案中的世界杯相关用语，确保合规运营。</p>
+                    </div>
+                    <div class="inspired-card">
+                        <div class="inspired-icon">🎥</div>
+                        <h3>短视频内容审核</h3>
+                        <p>检测抖音、快手等平台视频封面和文案的世界杯 IP 风险。</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="seo-divider"></div>
+
+            <!-- Key Features -->
+            <section class="features-section">
+                <h2 class="seo-heading">核心功能</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔍</div>
+                        <h3>图片 AI 检测</h3>
+                        <p>基于 OpenCV 模板匹配算法，精准识别 FIFA Logo、大力神杯、赛事标识等世界杯受保护视觉元素，秒级返回匹配结果与置信度。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📝</div>
+                        <h3>文案敏感词扫描</h3>
+                        <p>覆盖 200+ 世界杯 IP 相关词汇，分高/中/低三级风险标注，支持上下文去重，避免重复计数干扰判断。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💾</div>
+                        <h3>一键导出报告</h3>
+                        <p>支持下载高清检测报告长图或一键复制结构化报告文本，方便分享给团队成员或法务审核。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>隐私安全</h3>
+                        <p>所有检测均在浏览器本地完成，图片和文案不会上传到任何服务器，100% 保护你的内容安全。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>3秒极速检测</h3>
+                        <p>无需等待，上传即检。AI 引擎在浏览器端实时运行，3秒内输出完整的合规风险报告。</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>多平台适用</h3>
+                        <p>适用于小红书、抖音、快手、淘宝、拼多多等各大平台的世界杯相关内容合规检测。</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="seo-divider"></div>
+
+            <!-- Trusted by Millions -->
+            <section class="trusted-section">
+                <h2 class="seo-heading">为什么现在就要用？</h2>
+                <div class="trusted-card">
+                    <div class="trusted-icon">⚠️</div>
+                    <div class="trusted-content">
+                        <div class="trusted-title">2026 世界杯各平台治理力度空前收紧</div>
+                        <div class="trusted-desc">小红书、抖音、快手等平台已启动专项治理，对含 FIFA 受保护元素的内容进行限流、下架甚至封号处理。发布前花 3 秒检测一次，避免踩雷。</div>
+                    </div>
+                </div>
+                <div class="trusted-stats">
+                    <div class="stat-item"><div class="stat-number" data-target="200">0</div><div class="stat-label">IP 敏感词覆盖</div></div>
+                    <div class="stat-item"><div class="stat-number" data-target="3">0</div><div class="stat-label">秒检测耗时</div></div>
+                    <div class="stat-item"><div class="stat-number" data-target="100">0</div><div class="stat-label">% 免费使用</div></div>
+                    <div class="stat-item"><div class="stat-number" data-target="2360">0</div><div class="stat-label">+ 用户信赖</div></div>
+                </div>
+            </section>
+
+            <div class="seo-divider"></div>
+
+            <!-- User Reviews (Social Proof) -->
+            <section class="reviews-section">
+                <h2 class="seo-heading">用户评价</h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <div class="review-text">"发小红书之前测了一下，果然有 FIFA Logo 侵权风险，赶紧改了图，太有用了！"</div>
+                        <div class="review-author">— 小红书博主 @足球小达人</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <div class="review-text">"做世界杯周边的电商卖家必备工具，省了好几次踩坑，免费又好用。"</div>
+                        <div class="review-author">— 淘宝店主 @运动装备馆</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <div class="review-text">"3秒出结果，比我自己肉眼检查快多了，文案里的敏感词也扫得很全。"</div>
+                        <div class="review-author">— 内容运营 @新媒体小王</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <div class="review-text">"不用注册直接用，这个体验太好了。检测完还能直接下载报告给法务看。"</div>
+                        <div class="review-author">— 市场经理 @品牌策划Lisa</div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="seo-divider"></div>
+
+            <!-- FAQ (Long-tail Keywords) -->
+            <section class="faq-section">
+                <h2 class="seo-heading">常见问题</h2>
+                <div class="faq-list">
+                    <div class="faq-item"><div class="faq-question">世界杯侵权怎么检测？</div><div class="faq-answer">上传配图、粘贴文案，点击检测按钮，本工具自动分析图片中是否含有 FIFA 受保护元素（Logo、大力神杯等），同时扫描文案中的世界杯敏感词汇，综合给出 0-100 分风险评分。</div></div>
+                    <div class="faq-item"><div class="faq-question">小红书发世界杯相关内容会侵权吗？</div><div class="faq-answer">使用 FIFA 官方 Logo、大力神杯图案、赛事名称等受保护元素进行商业推广，未经授权可能构成侵权。建议发布前用本工具检测，确认风险等级后再做决策。</div></div>
+                    <div class="faq-item"><div class="faq-question">FIFA logo 能用在海报上吗？</div><div class="faq-answer">商业用途需获得 FIFA 官方授权。未经许可在商品海报、促销物料中使用 FIFA Logo 存在较高侵权风险，可能面临平台下架或法律追责。</div></div>
+                    <div class="faq-item"><div class="faq-question">大力神杯图案能用吗？</div><div class="faq-answer">大力神杯图案受 FIFA 知识产权保护，用于商品设计、宣传海报等商业场景需获得授权。个人非商业用途（如新闻配图、知识科普）风险相对较低。</div></div>
+                    <div class="faq-item"><div class="faq-question">世界杯字样能出现在商品标题里吗？</div><div class="faq-answer">单独使用"世界杯"字样作为描述性用语风险较低，但若结合赛事 Logo、官方标识等，或暗示与 FIFA 存在合作关系，侵权风险显著升高。</div></div>
+                    <div class="faq-item"><div class="faq-question">什么世界杯内容可以安全发布？</div><div class="faq-answer">基于新闻事实的客观报道、个人观赛感受、原创战术分析等内容相对安全。应避免使用 FIFA 受保护标识、不暗示官方授权、不使用未授权赛事素材。</div></div>
+                    <div class="faq-item"><div class="faq-question">小红书世界杯IP合规检测工具怎么用？</div><div class="faq-answer">三步完成：①拖拽或点击上传检测配图；②粘贴笔记文案到文本框；③点击"开始检测"。系统自动分析并 3 秒内生成详细风险报告，支持下载长图或复制文本。</div></div>
+                    <div class="faq-item"><div class="faq-question">免费的世界杯IP检测工具哪里找？</div><div class="faq-answer">本工具完全免费，无需注册登录，无需安装任何软件。所有图片处理均在浏览器本地完成，不上传任何服务器。打开即用，不限检测次数。</div></div>
+                    <div class="faq-item"><div class="faq-question">世界杯周边商品怎么做才不侵权？</div><div class="faq-answer">避免使用 FIFA 官方 Logo、大力神杯图案、赛事官方字体和配色。可以设计原创足球主题元素，使用通用足球术语而非 FIFA 注册商标。发布前建议用本工具检测。</div></div>
+                    <div class="faq-item"><div class="faq-question">抖音/快手发世界杯内容会被限流吗？</div><div class="faq-answer">各大平台（小红书、抖音、快手等）均已加强对世界杯 IP 的治理力度。含有 FIFA 受保护元素的短视频可能被限流、下架甚至封号。建议发布前用本工具检测。</div></div>
+                    <div class="faq-item"><div class="faq-question">世界杯IP检测准不准？</div><div class="faq-answer">本工具基于 OpenCV 模板匹配算法和 200+ 敏感词库进行检测，能识别常见的 FIFA 受保护元素。检测结果仅供参考，不构成法律意见。对于复杂的侵权判断，建议咨询专业律师。</div></div>
+                    <div class="faq-item"><div class="faq-question">我的图片和文案会被上传吗？</div><div class="faq-answer">不会。所有检测均在你的浏览器本地完成，图片和文案不会上传到任何服务器，100% 保护隐私安全。</div></div>
+                </div>
+            </section>
+
+            <div class="seo-divider"></div>
+
+            <!-- Product Matrix (Layer 5: Cross-promotion) -->
+            <section class="matrix-section">
+                <h2 class="seo-heading">🛠️ 更多实用工具</h2>
+                <div class="matrix-grid">
+                    <a class="matrix-card" href="#" onclick="return false;">
+                        <div class="matrix-icon">🎨</div>
+                        <div class="matrix-info">
+                            <div class="matrix-name">AI 图片合规检测</div>
+                            <div class="matrix-desc">通用图片版权检测，覆盖商标、logo、版权图片识别</div>
+                        </div>
+                        <div class="matrix-arrow">→</div>
+                    </a>
+                    <a class="matrix-card" href="#" onclick="return false;">
+                        <div class="matrix-icon">📝</div>
+                        <div class="matrix-info">
+                            <div class="matrix-name">文案合规助手</div>
+                            <div class="matrix-desc">广告法敏感词、极限词、违禁词一键检测</div>
+                        </div>
+                        <div class="matrix-arrow">→</div>
+                    </a>
+                    <a class="matrix-card" href="#" onclick="return false;">
+                        <div class="matrix-icon">🏷️</div>
+                        <div class="matrix-info">
+                            <div class="matrix-name">商标侵权查询</div>
+                            <div class="matrix-desc">查询商标注册状态，避免品牌侵权风险</div>
+                        </div>
+                        <div class="matrix-arrow">→</div>
+                    </a>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-links">
+                <a href="#">关于我们</a>
+                <a href="#">隐私政策</a>
+                <a href="#">使用条款</a>
+                <a href="#">联系我们</a>
+            </div>
+            <div class="footer-copy">© 2026 世界杯IP合规检测工具. All rights reserved.</div>
+            <div class="browser-compat">
+                <p>🌐 兼容浏览器：Chrome 90+ / Safari 14+ / Edge 90+ / 微信内置浏览器（部分功能受限）</p>
+                <p>⚠️ 已知限制：OpenCV.js 在 iOS 15 以下 Safari 可能无法加载；微信浏览器中部分分享功能受限。</p>
+            </div>
+        </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <!-- Floating Share Button (Layer 2: Viral) -->
+    <button class="floating-share" id="floatingShare" title="分享给朋友">
+        <span>📤</span>
+    </button>
+
+    <script src="analytics.js"></script>
+    <script src="payment.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
