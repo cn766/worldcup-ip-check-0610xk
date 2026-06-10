@@ -1,0 +1,5 @@
+
+ ⛅️ wrangler 4.99.0
+───────────────────
+✨ Successfully created the 'worldcup-ip-check-0610xk' project. It will be available at https://worldcup-ip-check-0610xk.pages.dev/ once you create your first deployment.
+To deploy a folder of assets, run 'wrangler pages deploy [directory]'.

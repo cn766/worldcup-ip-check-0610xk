@@ -1,0 +1,21 @@
+
+ ⛅️ wrangler 4.99.0
+───────────────────
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mProcessing wrangler.toml configuration:[0m
+
+    - Unexpected fields found in top-level field: "headers"
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mProcessing wrangler.toml configuration:[0m
+
+    - Unexpected fields found in top-level field: "headers"
+
+
+Uploading... (0/36)
+Uploading... (12/36)
+Uploading... (24/36)
+Uploading... (36/36)
+✨ Success! Uploaded 36 files (3.05 sec)
+
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://731b3de4.worldcup-ip-check-0610xk.pages.dev
